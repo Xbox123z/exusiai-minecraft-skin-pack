@@ -1,0 +1,13 @@
+新约能天使 Minecraft 皮肤包做好了。
+
+一套原创像素皮肤，三个版本：
+• Java：Classic + Slim PNG
+• Bedrock C++：.mcpack 皮肤包
+• Rust：内嵌资源 + 校验/导出工具
+
+下载与说明：
+https://github.com/Xbox123z/exusiai-minecraft-skin-pack
+
+非官方粉丝制作，仅供个人非商业使用。
+
+#Minecraft #MinecraftSkin #Arknights #Exusiai #明日方舟 #新约能天使 #PixelArt #Rust

@@ -1,0 +1,9 @@
+[package]
+name = "exusiai-minecraft-skin"
+version = "1.0.0"
+edition = "2021"
+description = "Unofficial fan-made Exusiai Minecraft skin assets with a small Rust validator/exporter"
+license = "MIT"
+readme = "../README.md"
+
+[dependencies]
